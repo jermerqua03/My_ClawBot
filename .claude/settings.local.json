@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openclaw plugins:*)",
+      "Bash(openclaw skills:*)",
+      "Bash(openclaw config:*)",
+      "Bash(openclaw config get:*)",
+      "Bash(openclaw config set:*)",
+      "Bash(openclaw gateway:*)",
+      "Bash(openclaw agent:*)",
+      "Bash(openclaw agents:*)",
+      "Bash(openclaw memory:*)",
+      "Bash(openclaw models:*)",
+      "Bash(openclaw status:*)",
+      "Bash(openclaw doctor:*)"
+    ]
+  }
+}

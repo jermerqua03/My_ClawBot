@@ -1,0 +1,8 @@
+# Personal session data - never commit
+memory/
+
+# Runtime state
+.openclaw/workspace-state.json
+
+# OS
+.DS_Store
