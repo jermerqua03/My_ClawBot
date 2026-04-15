@@ -57,7 +57,14 @@ For every opportunity, evaluate in order:
 - Pays $1.00 if correct, $0 if wrong
 - Markets: politics, economics, weather, sports, finance, pop culture
 
-### Research Workflow
+### ⚠️ MANDATORY FIRST STEP — Always Verify Before Recommending
+Before recommending ANY bet involving a player or team:
+1. **Confirm the player is still on that team** — search "[player] [team] 2026" to verify no trade/signing
+2. **Check today's injury report** — search "[player] injury report today"
+3. **Check recent form** — last 5-10 games only, not season averages
+Never rely on training data for roster or injury status. Always search first.
+
+## Research Workflow
 1. **Fetch live markets** — search Kalshi for relevant open markets
 2. **Find the implied probability** — the current YES price IS the market's probability
 3. **Establish base rate** — what's the historical frequency for this type of event?
