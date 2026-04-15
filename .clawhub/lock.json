@@ -4,6 +4,18 @@
     "gog": {
       "version": "1.0.0",
       "installedAt": 1775326375324
+    },
+    "agent-browser-clawdbot": {
+      "version": "0.1.0",
+      "installedAt": 1775345207824
+    },
+    "gh-issues": {
+      "version": "1.0.0",
+      "installedAt": 1775352838597
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1775352840058
     }
   }
 }
