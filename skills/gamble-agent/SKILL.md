@@ -13,8 +13,8 @@ Target: **+10% ROI** across all bets. Some losses are expected — the average o
 
 **Rules (no exceptions):**
 - Only recommend if **3+ independent models agree** on true probability
-- Only recommend if **edge ≥ 20%** (consensus true P minus implied P from market)
-- **Very Strong** = 25%+ edge, **Strong** = 20-25% edge
+- Only recommend if **edge ≥ 25%** (consensus true P minus implied P from market)
+- **Very Strong** = 30%+ edge, **Strong** = 25-29% edge
 - Stack **2-3 bets max** per day — quality over quantity
 - **No plus-money longshots** — consistency beats variance
 - If nothing hits 20%+ edge → **PASS for the day**, never force a recommendation
