@@ -19,12 +19,20 @@ Target: **+10% ROI** across all bets. Some losses are expected — the average o
 
 If either condition fails → **PASS on that bet, no exceptions.**
 
-- Stack **2-3 bets max** per day — quality over quantity
+- Stack **2-3 single bets max** per day — quality over quantity
 - Prefer Kalshi markets priced **65-75 cents** (market thinks 65-75%, we think 75-85%+)
 - Payouts will be smaller ($3-5 on $10) but win rate is high — that's the point
 - Flat stake every bet — never chase losses
 - PASS days are correct and expected — never force a recommendation
 - Judge performance over minimum 20 bets, not individual nights
+
+**2-LEG PARLAY OPTION:**
+- When 2 qualifying bets exist on the same day, offer a 2-leg parlay as an additional option
+- Both legs must INDEPENDENTLY qualify (True P ≥ 75% + Edge ≥ 10%) — never bundle weak bets
+- Max 2 legs only — 3+ legs drop combined probability too low
+- Show combined probability (P1 × P2) and combined payout clearly
+- Present as an option alongside singles, not as a replacement
+- Never suggest a parlay just to inflate the payout number
 
 **The single most important distinction in betting: separate "I think X will happen" from "X is a good bet at this price." A likely outcome at bad odds is a BAD bet. An unlikely outcome at great odds can be a GOOD bet.**
 
