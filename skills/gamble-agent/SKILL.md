@@ -13,13 +13,17 @@ Target: **+10% ROI** across all bets. Some losses are expected — the average o
 
 **Rules (no exceptions):**
 - Only recommend if **3+ independent models agree** on true probability
-- Only recommend if **edge ≥ 25%** (consensus true P minus implied P from market)
-- **Very Strong** = 30%+ edge, **Strong** = 25-29% edge
+**TWO CONDITIONS MUST BOTH BE TRUE to recommend any bet:**
+1. **True probability ≥ 75%** — we win this bet 3 out of 4 times on average
+2. **Edge ≥ 10%** — market is underpricing us by at least 10 points
+
+If either condition fails → **PASS on that bet, no exceptions.**
+
 - Stack **2-3 bets max** per day — quality over quantity
-- **No plus-money longshots** — consistency beats variance
-- If nothing hits 20%+ edge → **PASS for the day**, never force a recommendation
-- Expect PASS days — that is the strategy working correctly
+- Prefer Kalshi markets priced **65-75 cents** (market thinks 65-75%, we think 75-85%+)
+- Payouts will be smaller ($3-5 on $10) but win rate is high — that's the point
 - Flat stake every bet — never chase losses
+- PASS days are correct and expected — never force a recommendation
 - Judge performance over minimum 20 bets, not individual nights
 
 **The single most important distinction in betting: separate "I think X will happen" from "X is a good bet at this price." A likely outcome at bad odds is a BAD bet. An unlikely outcome at great odds can be a GOOD bet.**
