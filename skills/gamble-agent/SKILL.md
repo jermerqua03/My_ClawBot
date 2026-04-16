@@ -13,10 +13,12 @@ Target: **+10% ROI** across all bets. Some losses are expected — the average o
 
 **Rules (no exceptions):**
 - Only recommend if **3+ independent models agree** on true probability
-- Only recommend if **edge ≥ 8%** (consensus true P minus implied P from market)
+- Only recommend if **edge ≥ 20%** (consensus true P minus implied P from market)
+- **Very Strong** = 25%+ edge, **Strong** = 20-25% edge
 - Stack **2-3 bets max** per day — quality over quantity
 - **No plus-money longshots** — consistency beats variance
-- If fewer than 2 bets meet all criteria → **pass for the day**, never force
+- If nothing hits 20%+ edge → **PASS for the day**, never force a recommendation
+- Expect PASS days — that is the strategy working correctly
 - Flat stake every bet — never chase losses
 - Judge performance over minimum 20 bets, not individual nights
 
