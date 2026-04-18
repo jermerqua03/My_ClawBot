@@ -1,0 +1,19 @@
+{
+  "startingBankroll": 1000,
+  "currentBankroll": 1000,
+  "totalWagered": 0,
+  "totalProfit": 0,
+  "roi": 0,
+  "record": { "wins": 0, "losses": 0, "pushes": 0 },
+  "simStart": "2026-04-18",
+  "simEnd": "2026-05-02",
+  "currentStrategy": {
+    "trueP_threshold": 75,
+    "edge_threshold": 10,
+    "maxBetsPerDay": 3,
+    "flatStake": 25,
+    "parlayAllowed": true,
+    "parlayMaxLegs": 2
+  },
+  "days": []
+}
